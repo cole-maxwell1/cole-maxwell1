@@ -1,5 +1,7 @@
 # 👋 Hi, I’m Cole
-- 👀 I’m interested in: **Full Stack Web Development**
-- 🌱 I’m currently learning: &nbsp; <img src=https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Go_Logo_Blue.svg/2560px-Go_Logo_Blue.svg.png width="40"/> &nbsp;
-- 📫 How to reach me: [cole@codecraftsmen.dev](mailto:cole@codecraftsmen.dev)
-- 👨‍💻 Checkout my [Website](https://www.colemaxwell.dev/)
+- 📍 Sioux Falls, South Dakota
+- 🎓 University of Minnesota, Morris
+  
+Hi, I'm Cole. I have been a professional software developer since 2023, specializing in enterprise system modernization and open-source technologies.
+
+At the heart of every business are people, and I believe technology should make their lives better. My approach focuses on building upon existing foundations, reducing unnecessary complexity, and delivering reliable, maintainable software that empowers people and helps businesses thrive over the long term.
